@@ -1,0 +1,5 @@
+.\build
+.vscode
+
+# Ignore build artifacts inside Tic-Tac-Toe directory
+tic-tac-toe/build
